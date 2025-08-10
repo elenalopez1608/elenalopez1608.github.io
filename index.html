@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio de Elena López - Soluciones Informáticas</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" integrity="sha512-9usAa10IRO0HhonpyAIVpjrylPvoDwiPUiKdWk5t3PyolY1cOd4DSE0Ga+ri4AuTroPR5aQvXU9xC6qOPnzFeg==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <style>
+        :root {
+            --color-primary: #572364; /* Tu Morado/Violeta deseado */
+            --color-secondary: #fbf8f5; /* Beige muy claro para fondo */
+            --color-accent: #e0ac4a; /* Dorado suave para acentos */
+            --color-text: #4a4a4a; /* Gris oscuro para el texto */
+            --color-light-text: #ffffff; /* Blanco para texto en fondos oscuros */
+            --color-card-bg: #fdfdfd; /* Fondo de tarjeta casi blanco */
+            --color-border: #e8e8e8; /* Gris claro para bordes */
+            --color-shadow: rgba(0, 0, 0, 0.08);
+        }
+
+        body {
+            font-family: 'Roboto', sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: var(--color-secondary);
+            color: var(--color-text);
+            line-height: 1.6;
+            transition: background-color 0.3s ease;
+        }
+
+        header {
+            background-color: var(--color-primary);
+            color: var(--color-light-text);
+            padding: 2.5rem 1rem;
+            text-align: center;
+            box-shadow: 0 4px 8px var(--color-shadow);
+        }
+
+        header h1 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 3em;
+            color: var(--color-accent);
+            margin-bottom: 0.5rem;
+            letter-spacing: 1px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        header h1 .icon-computer {
+            font-size: 0.8em;
+            line-height: 1;
+        }
+
+        header p {
+            font-size: 1.3em;
+            margin-top: 0.5rem;
+            opacity: 0.9;
+        }
+
+        main {
+            max-width: 1000px;
+            margin: 2.5rem auto;
+            padding: 0 1.5rem;
+        }
+
+        section {
+            background-color: var(--color-card-bg);
+            padding: 2.5rem;
+            margin-bottom: 2.5rem;
+            border-radius: 10px;
+            box-shadow: 0 6px 12px var(--color-shadow);
+            transition: box-shadow 0.3s ease;
+        }
+
+        section:hover {
+            box-shadow: 0 8px 16px var(--color-shadow);
+        }
+
+        section h2 {
+            font-family: 'Montserrat', sans-serif;
+            font-size: 2.2em;
+            color: var(--color-primary);
+            border-bottom: 3px solid var(--color-accent);
+            padding-bottom: 0.8rem;
+            margin-bottom: 2rem;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+        }
+
+        section h2 i {
+            font-size: 0.9em;
+        }
+
+        section p {
+            font-size: 1.1em;
+            text-align: justify;
+        }
+
+        .skills ul {
+            list-style: none;
+            padding: 0;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+            gap: 1.2rem;
+        }
+
+        .skills li {
+            background-color: var(--color-secondary);
+            padding: 1rem;
+            border-radius: 8px;
+            text-align: center;
+            font-weight: bold;
+            color: var(--color-primary);
+            border: 1px solid var(--color-border);
+            font-size: 1.05em;
+            transition: background-color 0.3s ease, color 0.3s ease;
+        }
+
+        .skills li:hover {
+            background-color: var(--color-primary);
+            color: var(--color-light-text);
+        }
+
+        .projects-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 2rem;
+        }
+
+        .project-card {
+            background-color: var(--color-card-bg);
+            border: 1px solid var(--color-border);
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 4px 8px var(--color-shadow);
+            display: flex;
+            flex-direction: column;
+            padding-bottom: 1.5rem;
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+
+        .project-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px var(--color-shadow);
+        }
+
+        .project-card h3 {
+            color: var(--color-primary);
+            padding: 1.2rem 1.5rem 0.5rem;
+            margin: 0;
+            font-size: 1.6em;
+            font-family: 'Montserrat', sans-serif;
+            border-bottom: 1px solid var(--color-border);
+            padding-bottom: 1rem;
+            margin-bottom: 1rem;
+        }
+
+        .project-card p {
+            padding: 0 1.5rem;
+            color: var(--color-text);
+            font-size: 1em;
+            flex-grow: 1;
+            text-align: left;
+        }
+
+        footer {
+            text-align: center;
+            padding: 2rem;
+            background-color: var(--color-primary);
+            color: var(--color-light-text);
+            font-size: 1em;
+            margin-top: 3rem;
+        }
+
+        footer a {
+            color: var(--color-accent);
+            margin: 0 10px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: color 0.3s ease;
+        }
+
+        footer a:hover {
+            color: var(--color-light-text);
+        }
+
+        @media (max-width: 768px) {
+            header h1 { font-size: 2.5em; flex-direction: column; gap: 5px;}
+            header h1 .icon-computer { font-size: 0.7em; }
+            header p { font-size: 1.1em; }
+            section h2 { font-size: 1.9em; padding-bottom: 0.5rem; display: flex; align-items: center; justify-content: center; gap: 8px; }
+            .skills ul { grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); }
+            .projects-grid { grid-template-columns: 1fr; }
+            section { padding: 1.8rem; margin-bottom: 1.8rem; }
+        }
+
+        .contact-links i {
+            margin-right: 8px;
+            color: var(--color-accent);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1><span class="icon-computer"><i class="fas fa-laptop-code"></i></span> ¡Hola! Soy Elena López</h1>
+        <p>Desarrolladora Web y Especialista en Soluciones Informáticas Integrales</p>
+    </header>
+
+    <main>
+        <section>
+            <h2><i class="fas fa-user"></i> Sobre mí</h2>
+            <p>Soy una apasionada de la informática con una misión doble: transformar ideas en **soluciones digitales funcionales** y asegurar que tu equipo de trabajo opere sin contratiempos. Mi experiencia abarca desde el desarrollo de **sistemas a medida** para negocios (como gestión de bibliotecas e inventarios) hasta el **mantenimiento y reparación** de equipos para garantizar su máximo rendimiento. </p>
+            <p>Mi enfoque es ofrecer un servicio completo y confiable, combinando habilidades de programación con un profundo conocimiento técnico para resolver cualquier desafío que se presente.</p>
+        </section>
+
+        <section class="skills">
+            <h2><i class="fas fa-code"></i> Mis Habilidades Técnicas</h2>
+            <ul>
+                <li>HTML & CSS</li>
+                <li>JavaScript</li>
+                <li>Mantenimiento y Reparación de PC</li>
+                <li>Git & GitHub</li>
+                <li>XAMPP / Codespaces</li>
+                <li>SQL / NoSQL</li>
+                <li>Desarrollo de Sistemas</li>
+                <li>Documentación Técnica</li>
+            </ul>
+        </section>
+
+        <section class="projects">
+            <h2><i class="fas fa-rocket"></i> Servicios Destacados</h2>
+            <p>Aquí te presento una muestra de mi trabajo y las soluciones que puedo ofrecer para tu negocio o necesidades personales.</p>
+            <div class="projects-grid">
+                <div class="project-card">
+                    <h3>Sistemas de Negocio a Medida</h3>
+                    <p>Desarrollo de soluciones especializadas en gestión de bibliotecas, inventarios, y administración de empresas para optimizar procesos y mejorar la eficiencia.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Mantenimiento y Soporte Técnico</h3>
+                    <p>Servicios de diagnóstico, reparación de fallas de hardware y software, optimización de sistemas y asistencia técnica para mantener tus equipos en perfecto estado.</p>
+                </div>
+                <div class="project-card">
+                    <h3>Portafolios y Páginas Web</h3>
+                    <p>Creación de sitios web profesionales y portafolios digitales para mostrar tus habilidades, productos y proyectos a clientes y empleadores potenciales.</p>
+                </div>
+            </div>
+        </section>
+
+        <section>
+            <h2><i class="fas fa-envelope"></i> Contacto</h2>
+            <p>¿Tienes un proyecto en mente, necesitas un sistema a medida o requieres asistencia técnica para tus equipos? ¡Contáctame!</p>
+            <p class="contact-links">
+                Email: <a href="mailto:elopezm160894@gmail.com"><i class="fas fa-envelope"></i> elopezm160894@gmail.com</a><br>
+                GitHub: <a href="https://github.com/elenalopez.githug.io" target="_blank"><i class="fab fa-github"></i> github.com/elenalopez.githug.io</a><br>
+                LinkedIn: <a href="https://www.linkedin.com/in/elena-lopez-b91251295/" target="_blank"><i class="fab fa-linkedin"></i> linkedin.com/in/elena-lopez-b91251295/</a>
+            </p>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Elena López. Todos los derechos reservados.</p>
+        <p>
+            <a href="https://instagram.com/@elopezm160894" target="_blank"><i class="fab fa-instagram"></i> Instagram</a> |
+            <a href="https://wa.me/+584245723424" target="_blank"><i class="fab fa-whatsapp"></i> WhatsApp</a>
+        </p>
+    </footer>
+</body>
+</html>
